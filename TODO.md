@@ -1,17 +1,17 @@
-## Doğan
+### Doğan
 
 * cat
 * uniq
 
-## Hüseyin
+### Hüseyin
 
 * sleep
 * echo
 
-## Cihan
+### Cihan
 
 * 
 
-## Berker
+### Berker
 
-* [ ] date
+* date
