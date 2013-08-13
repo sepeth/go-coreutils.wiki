@@ -23,7 +23,7 @@
 * truncate
 * vdir
 * base64
-* cat
+* ~~cat~~
 * cksum
 * comm
 * csplit
@@ -61,7 +61,7 @@
 * date
 * dirname
 * du
-* echo
+* ~~echo~~
 * env
 * expr
 * factor
@@ -81,7 +81,7 @@
 * readlink
 * runcon
 * seq
-* sleep
+* ~~sleep~~
 * stat
 * stty
 * su
@@ -95,6 +95,5 @@
 * uptime
 * users
 * who
-* whoami
+* ~~whoami~~
 * yes
-* Other
