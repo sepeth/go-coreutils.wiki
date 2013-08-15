@@ -15,6 +15,16 @@
   ```sh
   $ git push -f origin sleep
   ```
+* Commit mesajını aşağıdaki gibi bir formatta yazın:
+  ```
+  Add <command_name> command.
+  ```
+* Eğer commit mesajını değiştirmek istiyorsanız, rebase esnasında ilk commit'i `r`
+  olarak seçebilir ya da son commit'in mesajını değiştirmek istiyorsanız aşağıdaki
+  komutu kullanabilirsiniz:
+  ```sh
+  $ git commit --amend
+  ```
 
 ## Go önerileri
 
