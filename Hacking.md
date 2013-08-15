@@ -15,3 +15,12 @@
   ```sh
   $ git push -f origin sleep
   ```
+
+## Go önerileri
+
+* Hata ve yardım iletilerini `stderr`'e yazdırın ve programdan negatif bir tam sayı
+  ile çıkış yapın:
+  ```go
+  fmt.Fprintln(os.Stderr, "hata mesajı")
+  os.Exit(-1)
+  ```
