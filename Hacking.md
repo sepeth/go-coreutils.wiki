@@ -28,9 +28,15 @@
 
 ## Go önerileri
 
-* Hata ve yardım iletilerini `stderr`'e yazdırın ve programdan negatif bir tam sayı
-  ile çıkış yapın:
+* Hata ve yardım iletilerini `stderr`'e yazdırın:
   ```go
   fmt.Fprintln(os.Stderr, "hata mesajı")
-  os.Exit(-1)
+  ```
+
+* Hata mesajı verip programı başarısız olarak sonlandırmanız gerekiyorsa log.Fatal()
+  fonksiyonunu veya benzerlerini kullanın:
+  ```go
+  if err != nil {
+      log.Fatal(err)
+  }
   ```
