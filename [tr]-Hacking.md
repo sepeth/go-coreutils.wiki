@@ -32,11 +32,3 @@
   ```go
   fmt.Fprintln(os.Stderr, "hata mesajı")
   ```
-
-* Hata mesajı verip programı başarısız olarak sonlandırmanız gerekiyorsa log.Fatal()
-  fonksiyonunu veya benzerlerini kullanın:
-  ```go
-  if err != nil {
-      log.Fatal(err)
-  }
-  ```
