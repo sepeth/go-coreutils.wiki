@@ -77,7 +77,7 @@
 * pinky
 * printenv
 * printf
-* pwd
+* ~~pwd~~
 * readlink
 * runcon
 * seq
@@ -92,7 +92,7 @@
 * tty
 * uname
 * unlink
-* uptime
+* ~~uptime~~
 * users
 * who
 * ~~whoami~~
